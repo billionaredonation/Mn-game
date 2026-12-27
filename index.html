@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0d0f">
+<meta name="referrer" content="no-referrer">
+<title>Don Studio — разработка для Telegram и веба</title>
+<link rel="stylesheet" href="style.css">
+<script>
+if (location.hash.includes("tgWebApp") || location.search.includes("tgWebApp")) {
+  const sdk=document.createElement("script");
+  sdk.src="https://telegram.org/js/telegram-web-app.js?65";
+  sdk.onload=()=>window.dispatchEvent(new Event('sdkready'));
+  document.head.append(sdk);
+}
+</script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0">
+<symbol id="logo" viewBox="0 0 42 34"><path fill="currentColor" fill-rule="evenodd" d="M10 1h16c10 0 17 7 14 17S30 33 20 33H0l6-18h10l-3 9h8c5 0 8-3 9-7s-1-7-6-7H7Z"/></symbol>
+<symbol id="send" viewBox="0 0 24 24"><path fill="currentColor" d="M2 10.3 20.6 3c1.2-.5 1.8.2 1.5 1.6l-3.2 15.1c-.2 1.1-.9 1.4-1.9.8L12 17l-2.5 2.4c-.4.4-.7.4-.8 0l.4-5.3L19 5.7c.5-.5-.1-.6-.6-.3L6.5 12.9 2 11.6q-1.7-.5 0-1.3"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 12h14M12 5v14"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.7" fill="none"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4Q15 2 13 2H5Q2 2 2 5V13Q2 15 4 15H5"/></g></symbol>
+</svg>
+<header id="top"><div class="wrap bar">
+<a class="brand" href="#top"><svg><use href="#logo"/></svg>Don Studio</a>
+<nav><a href="#services">Услуги</a><a href="#process">Как я работаю</a><a href="#faq">Вопросы</a></nav>
+<button class="outline" data-order><svg><use href="#send"/></svg>Оставить заявку</button>
+</div></header>
+<main>
+<section class="hero wrap">
+<div class="visual" aria-hidden="true">
+<svg viewBox="0 0 600 440" class="trace">
+<defs><linearGradient id="tail"><stop stop-color="#b6fa46" stop-opacity="0"/><stop offset=".46" stop-color="#c1fc44"/><stop offset="1" stop-color="#c1fc44" stop-opacity=".5"/></linearGradient></defs>
+<path d="M-65 366C-5 390 155 407 162 334 C169 267 35 319 101 371C160 418 259 319 319 252" fill="none" stroke="url(#tail)" stroke-width="1.9" stroke-dasharray="7 7" stroke-linecap="round"/>
+<g fill="#c1fb47"><defs><path id="spark" d="M0 -16 Q1 -1 14 0 Q1 1 0 16 Q-1 1 -14 0Q-1 -1 0 -16"/></defs><use href="#spark" transform="translate(143 120) scale(1.16) rotate(12)"/><use href="#spark" transform="translate(534 258) scale(.8) rotate(-8)"/></g>
+<g fill="#fff"><use href="#spark" transform="translate(170 99) scale(.42)"/><use href="#spark" transform="translate(428 395) scale(.54)"/></g>
+</svg>
+<img src="plane.webp" alt="" width="1280" height="950">
+</div>
+<div class="intro">
+<span class="status">Принимаю заявки</span>
+<h1>Разработка<span class="breaker"></span> для<br> <em>Telegram<span class="breaker"></span> и веба</em></h1>
+<p>Создаю мини-приложения, ботов и сайты. Помогу продумать логику, соберу интерфейс и&nbsp;запущу проект.</p>
+<button class="action" data-order><svg><use href="#send"/></svg>Обсудить проект</button>
+</div>
+</section>
+<section class="wrap" id="services">
+<h2>Услуги</h2>
+<div class="cards">
+<button data-service="mini"><img src="mini.webp" alt=""><b>Telegram Mini Apps</b><span>Магазины, личные кабинеты и игры прямо в Telegram.</span><i><svg><use href="#plus"/></svg></i></button>
+<button data-service="bot"><img src="bot.webp" alt=""><b>Telegram-боты</b><span>Запись клиентов, ответы на вопросы и уведомления о заявках.</span><i><svg><use href="#plus"/></svg></i></button>
+<button data-service="web"><img src="web.webp" alt=""><b>Сайты</b><span>Лендинги, портфолио и каталоги с&nbsp;формой обратной связи.</span><i><svg><use href="#plus"/></svg></i></button>
+</div>
+</section>
+<section class="wrap info" id="process"><h2>Как я работаю</h2>
+<div class="flow">
+<article><b>Обсуждаем задачу</b><p>Ты рассказываешь об идее. Я уточняю, кто будет пользоваться продуктом и что нужно для первой версии.</p></article>
+<article><b>Согласуем план</b><p>Фиксируем функции, стоимость и сроки. По ходу работы я показываю, как всё выглядит и работает.</p></article>
+<article><b>Запускаем проект</b><p>Проверяем основные сценарии на телефоне и компьютере. Я помогаю с запуском и передаю исходники.</p></article>
+</div>
+</section>
+<section class="wrap info" id="faq"><h2>Вопросы</h2>
+<details><summary>Сколько стоит разработка?</summary><p>Цена зависит от числа экранов, логики и подключаемых сервисов. Опиши задачу в заявке, и я оценю стоимость и срок до начала работы.</p></details>
+<details><summary>Что делать, если есть только идея?</summary><p>Расскажи, что должен уметь клиент. Например, выбрать тренировку и записаться на свободное время. Я помогу выбрать между сайтом, ботом и мини-приложением.</p></details>
+<details><summary>Можно доработать существующий проект?</summary><p>Да, пришли описание проблемы и ссылку на публичную версию, если она есть. Пароли, ключи и токены присылать не нужно.</p></details>
+</section>
+</main>
+<footer class="wrap bar"><a class="brand" href="#top"><svg><use href="#logo"/></svg>Don Studio</a><button class="outline" data-order>Обсудить проект</button></footer>
+<div id="setupArea" hidden><button type="button" class="link" id="setup">Демо · Настроить получателя</button></div>
+<dialog id="modal" aria-labelledby="heading">
+<div class="sheet">
+<button class="close" aria-label="Закрыть"><svg><use href="#plus"/></svg></button>
+<h2 id="heading" tabindex="-1"></h2>
+<section id="detail" hidden><p id="description"></p><ul id="features"></ul><p class="note">Стоимость и срок согласуем после обсуждения задачи.</p><button class="action" id="choose">Выбрать услугу</button></section>
+<form id="brief" hidden>
+<label>Услуга<select name="service">
+<option value="auto">Помоги выбрать</option><option value="mini">Telegram Mini App</option><option value="bot">Telegram-бот</option><option value="web">Сайт</option>
+</select></label>
+<label>Что нужно сделать?<textarea name="task" required rows="4" maxlength="550" placeholder="Например, хочу принимать заказы из TikTok и получать уведомления в Telegram"></textarea></label>
+<label>Срок<select name="timing"><option>Обсудим</option><option>В течение недели</option><option>В течение месяца</option><option>Без спешки</option></select></label>
+<label>Бюджет <small>по желанию</small><input type="text" name="budget" maxlength="48" placeholder="Сумма и валюта"></label>
+<p class="note">Без паролей и токенов. Перед отправкой ты сможешь проверить текст.</p>
+<button class="action">Проверить заявку</button>
+</form>
+<section id="review" hidden>
+<textarea readonly rows="7" aria-label="Текст заявки" id="message"></textarea>
+<p class="note" id="hint"></p>
+<a id="chat" class="action" target="_blank" rel="noopener noreferrer"><svg><use href="#send"/></svg>Открыть Telegram</a>
+<button id="copyText" class="outline"><svg><use href="#copy"/></svg><span aria-live="polite">Скопировать текст</span></button>
+<button class="link" id="edit">Изменить заявку</button>
+</section>
+<form id="settings" hidden>
+<p>Укажи публичный ник личного аккаунта, на который хочешь получать заявки. Он будет виден клиентам.</p>
+<label>Получатель в Telegram<input type="text" name="handle" placeholder="@username" required maxlength="33" autocapitalize="none" autocomplete="off" spellcheck="false"></label>
+<label>Ник бота <small>для ссылки из TikTok, необязательно</small><input type="text" name="botname" placeholder="@example_bot" autocapitalize="none" maxlength="33" autocomplete="off" spellcheck="false"></label>
+<div id="out" hidden><p class="note">Ссылка для TikTok после подключения Main Mini App</p><input readonly aria-label="Ссылка на приложение"></div>
+<p class="note">Скачай готовый index.html, размести на HTTPS-хостинге и укажи его адрес в @BotFather. Эта демоверсия останется без получателя.</p>
+<button class="action">Скачать index.html</button>
+<p id="setupStatus" role="status"></p>
+</form>
+</div>
+</dialog>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body></html>
