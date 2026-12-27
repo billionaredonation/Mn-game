@@ -103,3 +103,4 @@ if(!receiver && template){
 }
 const route=/^tt_(mini|bot|web)(?:_[a-z0-9_-]{1,32})?$/.exec(campaign);
 if(route)detail(route[1]);
+
